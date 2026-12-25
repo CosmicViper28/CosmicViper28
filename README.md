@@ -1,16 +1,34 @@
-## Hi there 👋
+# Sup, I'm CosmicViper28
 
-<!--
-**CosmicViper28/CosmicViper28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer · Exploring distributed systems
 
-Here are some ideas to get you started:
+> Yo. Data engineer, Kotlin enjoyer. Never far from cats. 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests
+
+- developer tooling
+- type systems
+- side projects
+
+### Random fact
+
+- ⚡ My first program was a calculator in BASIC.
+
+### Who am I
+
+- 💬 Ask me about testing
+- 🌱 Learning Japanese and Indonesian
+
+### Tech I use
+
+- `Bash`
+- `Java`
+- `OCaml`
+- `Rust & Linux`
+- `Go & Docker`
+
+_Thanks for reading — feel free to look around._
+
+---
+
+_Stay hungry, stay foolish. — Stewart Brand_
